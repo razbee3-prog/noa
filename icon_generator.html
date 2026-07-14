@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { margin: 0; display: flex; align-items: center; justify-content: center; height: 100vh; background: #f0f0f0; }
+    .icon {
+      width: 1024px;
+      height: 1024px;
+      background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #A78BFA 100%);
+      border-radius: 224px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .icon::before {
+      content: '';
+      position: absolute;
+      top: -200px;
+      right: -200px;
+      width: 600px;
+      height: 600px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+    }
+    .letter {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+      font-size: 520px;
+      font-weight: 700;
+      color: white;
+      letter-spacing: -10px;
+      text-shadow: 0 8px 32px rgba(0,0,0,0.15);
+      position: relative;
+      z-index: 1;
+    }
+    .instructions {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1F2937;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-family: -apple-system, sans-serif;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="icon">
+    <span class="letter">N</span>
+  </div>
+  <div class="instructions">Right-click the icon above → Save Image As → noa_icon.png (1024x1024)</div>
+</body>
+</html>
